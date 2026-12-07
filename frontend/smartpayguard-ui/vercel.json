@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://smartpayguard.onrender.com/api/$1"
+    }
+  ]
+}
